@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+    <h1>calculator</h1>
+    <pre>
+    enter first number
+    <input type="text" id="fnum">
+
+    enter second number
+    <input type="text" id="snum"> 
+
+    <button onclick="add()">add</button>
+    <button onclick="sub()">sub</button>
+    <button onclick="mul()">mul</button>
+    <button onclick="divi()">divi</button>
+
+    <p id="result"></p>
+    </pre>
+
+    <script>
+        function add(){
+        let a=document.getElementById("fnum").value;
+        let b=document.getElementById("snum").value;
+        let c=Number(a)+Number(b);
+        document.getElementById("result").innerHTML="addition of two numbers:"+c;
+        }
+
+        function sub(){
+            let a=document.getElementById("fnum").value;
+            let b=document.getElementById("snum").value;
+            let c=Number(a)-Number(b);
+            document.getElementById("result").innerHTML="subtraction of two numbers:"+c;
+
+
+        }
+        function mul(){
+            let a=document.getElementById("fnum").value;
+            let b=document.getElementById("snum").value;
+            let c=Number(a)*Number(b);
+            document.getElementById("result").innerHTML="multiplication of two numbers:"+c;
+
+        }
+
+        function divi(){
+            let a=document.getElementById("fnum").value;
+            let b=document.getElementById("snum").value;
+            let c=Number(a)/(b);
+            document.getElementById("result").innerHTML="division of two numbers:"+c;
+        }
+
+    </script>
+
+
+
+
+</body>
+</html>

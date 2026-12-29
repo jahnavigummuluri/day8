@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <style>
+        .highlight{
+            background-color:lightblue ;
+            padding: 10px;
+            transform: scale(0.8);
+            border:2px solid black ;
+
+        }
+        .cards{
+            display: inline-block;
+            width: 150px;
+            padding: 20px;
+            margin: 20px;
+            background-color: lightgray;
+            text-align: center;
+            border-radius: 10px;
+            
+        }
+.completed{
+    text-decoration: line-through;
+}
+
+
+
+    </style>
+    <title>javascript Dom practice</title>
+</head>
+<body>
+    <h1>hello everyone</h1>
+    <div class="container">
+    <h1 id="title">student dashboard</h1>
+    <h2 id="message">welcome student</h2>
+    <input type="text" id="studentname" placeholder="enter your name">
+    <button onclick="showname()">show name</button>
+
+<h2>My subject</h2>
+.cart*4
+<div class="cards">html</div>
+<div class="cards">css</div>
+<div class="cards">javascript</div>
+<div class="cards">java</div>
+
+<button onclick="Highlightcards()">highlight subjects</button>
+
+<!-- getelementById -->
+
+<h2>my learning task</h2>
+
+<ul>
+    <li>learn html</li>
+    <li>learn css</li>
+    <li>learn javascript</li>
+    <li>practice DOM</li>
+</ul>
+<button onclick="countTask()">count Task</button>
+<p id="taskresult"></p>
+</div>
+
+<!-- gueryselector -->
+ <h2>student Profile</h2>
+ <p class="Profile">student : ram charan</p>
+ <p class="profile">course :Full stack Development</p>
+ <button onclick="changeFirstProfile()">change first profile</button>
+
+
+
+ <!-- gueryselector -->
+<h2>complete task</h2>
+<p class="task">complete html assignment</p>
+<p class="task">complete css assignment</p>
+<p class="task">complete javascript assignment</p>
+
+<button onclick="completetask()">complete all task</button>
+
+
+
+    <script>
+        //1.getelementById()
+        function showname(){
+            let name=document.getElementById("studentname").value;
+            document.getElementById("message").innerText="welcome, "+name+"!"
+        }
+
+        //2.getElementByclassname()
+function Highlightcards(){
+    let cards=document.getElementsByClassName("cards");
+    for(let i=0;i<cards.length;i++){
+        cards[i].classList.toggle("highlight");
+    }
+}
+
+
+// 3.getelementbtTagname
+
+function countTask(){
+let task=document.getElementsByTagName("li");
+document.getElementById("taskresult").innerHTML="total task :"+task.length;
+}
+
+
+// queryselector
+function changeFirstProfile(){
+    let FirstProfile=document.querySelector(".profile")
+    Firstprofile.innerText="student :javascript learner!"
+
+}
+
+// gueryselector
+function completetask(){
+    let tasks=document.querySelectorAll(".task")
+    tasks.forEach(function(task){
+        task.classlist.toggle("completed")
+    })
+}
+
+
+
+    </script>
+</body>
+</html>
